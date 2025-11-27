@@ -17,7 +17,7 @@ class RectangleTestCase(unittest.TestCase):
     def test_square_area(self):
         """Площадь квадрата"""
         res = area(10, 10)
-        self.assertEqual(res, 100)
+        self.assertEqual(res, 90)
     
     def test_normal_area(self):
         """Площадь обычного прямоугольника"""
